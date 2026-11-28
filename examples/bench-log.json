@@ -1,0 +1,494 @@
+{
+ "measurements": [
+  {
+   "serial": "PM12-0001",
+   "step": "1.1",
+   "value": 12.005,
+   "units": "V",
+   "timestamp": "2026-03-02T08:30:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0001",
+   "step": "1.2",
+   "value": 11.934,
+   "units": "V",
+   "timestamp": "2026-03-02T08:33:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0001",
+   "step": "2.1",
+   "value": 31.2,
+   "units": "mV",
+   "timestamp": "2026-03-02T08:36:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0001",
+   "step": "3.1",
+   "value": 90.79,
+   "units": "%",
+   "timestamp": "2026-03-02T08:39:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0001",
+   "step": "4.1",
+   "value": 5.415,
+   "units": "A",
+   "timestamp": "2026-03-02T08:42:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0001",
+   "step": "5.1",
+   "value": 460,
+   "units": "MOhm",
+   "timestamp": "2026-03-02T08:45:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0002",
+   "step": "1.1",
+   "value": 11.994,
+   "units": "V",
+   "timestamp": "2026-03-02T10:30:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0002",
+   "step": "1.2",
+   "value": 11.918,
+   "units": "V",
+   "timestamp": "2026-03-02T10:33:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0002",
+   "step": "2.1",
+   "value": 33.1,
+   "units": "mV",
+   "timestamp": "2026-03-02T10:36:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0002",
+   "step": "3.1",
+   "value": 90.94,
+   "units": "%",
+   "timestamp": "2026-03-02T10:39:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0002",
+   "step": "4.1",
+   "value": 5.492,
+   "units": "A",
+   "timestamp": "2026-03-02T10:42:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0002",
+   "step": "5.1",
+   "value": 526,
+   "units": "MOhm",
+   "timestamp": "2026-03-02T10:45:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0003",
+   "step": "1.1",
+   "value": 11.963,
+   "units": "V",
+   "timestamp": "2026-03-02T12:30:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0003",
+   "step": "1.2",
+   "value": 11.983,
+   "units": "V",
+   "timestamp": "2026-03-02T12:33:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0003",
+   "step": "2.1",
+   "value": 34.9,
+   "units": "mV",
+   "timestamp": "2026-03-02T12:36:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0003",
+   "step": "3.1",
+   "value": 90.57,
+   "units": "%",
+   "timestamp": "2026-03-02T12:39:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0003",
+   "step": "4.1",
+   "value": 5.571,
+   "units": "A",
+   "timestamp": "2026-03-02T12:42:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0003",
+   "step": "5.1",
+   "value": 405,
+   "units": "MOhm",
+   "timestamp": "2026-03-02T12:45:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0004",
+   "step": "1.1",
+   "value": 12.047,
+   "units": "V",
+   "timestamp": "2026-03-02T14:30:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0004",
+   "step": "1.2",
+   "value": 11.905,
+   "units": "V",
+   "timestamp": "2026-03-02T14:33:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0004",
+   "step": "2.1",
+   "value": 37.8,
+   "units": "mV",
+   "timestamp": "2026-03-02T14:36:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0004",
+   "step": "3.1",
+   "value": 90.22,
+   "units": "%",
+   "timestamp": "2026-03-02T14:39:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0004",
+   "step": "4.1",
+   "value": 5.565,
+   "units": "A",
+   "timestamp": "2026-03-02T14:42:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0004",
+   "step": "5.1",
+   "value": 463,
+   "units": "MOhm",
+   "timestamp": "2026-03-02T14:45:00",
+   "operator": "J. Rivera",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0005",
+   "step": "1.1",
+   "value": 12.013,
+   "units": "V",
+   "timestamp": "2026-03-03T06:30:00",
+   "operator": "M. Chen",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0005",
+   "step": "1.2",
+   "value": 11.932,
+   "units": "V",
+   "timestamp": "2026-03-03T06:33:00",
+   "operator": "M. Chen",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0005",
+   "step": "2.1",
+   "value": 39.6,
+   "units": "mV",
+   "timestamp": "2026-03-03T06:36:00",
+   "operator": "M. Chen",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0005",
+   "step": "3.1",
+   "value": 90.48,
+   "units": "%",
+   "timestamp": "2026-03-03T06:39:00",
+   "operator": "M. Chen",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0005",
+   "step": "4.1",
+   "value": 5.398,
+   "units": "A",
+   "timestamp": "2026-03-03T06:42:00",
+   "operator": "M. Chen",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0005",
+   "step": "5.1",
+   "value": 456,
+   "units": "MOhm",
+   "timestamp": "2026-03-03T06:45:00",
+   "operator": "M. Chen",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0006",
+   "step": "1.1",
+   "value": 11.995,
+   "units": "V",
+   "timestamp": "2026-03-03T08:30:00",
+   "operator": "M. Chen",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0006",
+   "step": "1.2",
+   "value": 11.973,
+   "units": "V",
+   "timestamp": "2026-03-03T08:33:00",
+   "operator": "M. Chen",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0006",
+   "step": "2.1",
+   "value": 42.5,
+   "units": "mV",
+   "timestamp": "2026-03-03T08:36:00",
+   "operator": "M. Chen",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0006",
+   "step": "3.1",
+   "value": 87.4,
+   "units": "%",
+   "timestamp": "2026-03-03T08:39:00",
+   "operator": "M. Chen",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0006",
+   "step": "3.1",
+   "value": 90.12,
+   "units": "%",
+   "timestamp": "2026-03-03T08:42:00",
+   "operator": "M. Chen",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0006",
+   "step": "4.1",
+   "value": 5.511,
+   "units": "A",
+   "timestamp": "2026-03-03T08:45:00",
+   "operator": "M. Chen",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0006",
+   "step": "5.1",
+   "value": 398,
+   "units": "MOhm",
+   "timestamp": "2026-03-03T08:48:00",
+   "operator": "M. Chen",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.3.1"
+  },
+  {
+   "serial": "PM12-0007",
+   "step": "1.1",
+   "value": 12.01,
+   "units": "V",
+   "timestamp": "2026-03-03T10:30:00",
+   "operator": "M. Chen",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.4.0"
+  },
+  {
+   "serial": "PM12-0007",
+   "step": "1.2",
+   "value": 11.917,
+   "units": "V",
+   "timestamp": "2026-03-03T10:33:00",
+   "operator": "M. Chen",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.4.0"
+  },
+  {
+   "serial": "PM12-0007",
+   "step": "2.1",
+   "value": 45.1,
+   "units": "mV",
+   "timestamp": "2026-03-03T10:36:00",
+   "operator": "M. Chen",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.4.0"
+  },
+  {
+   "serial": "PM12-0007",
+   "step": "3.1",
+   "value": 89.71,
+   "units": "%",
+   "timestamp": "2026-03-03T10:39:00",
+   "operator": "M. Chen",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.4.0"
+  },
+  {
+   "serial": "PM12-0007",
+   "step": "4.1",
+   "value": 5.86,
+   "units": "A",
+   "timestamp": "2026-03-03T10:42:00",
+   "operator": "M. Chen",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.4.0"
+  },
+  {
+   "serial": "PM12-0007",
+   "step": "5.1",
+   "value": 387,
+   "units": "MOhm",
+   "timestamp": "2026-03-03T10:45:00",
+   "operator": "M. Chen",
+   "station": "BENCH-A",
+   "software": "atp-seq 2.4.0"
+  },
+  {
+   "serial": "PM12-0008",
+   "step": "1.1",
+   "value": 12.001,
+   "units": "V",
+   "timestamp": "2026-03-03T12:30:00",
+   "operator": "M. Chen",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.4.0"
+  },
+  {
+   "serial": "PM12-0008",
+   "step": "1.2",
+   "value": 11.95,
+   "units": "V",
+   "timestamp": "2026-03-03T12:33:00",
+   "operator": "M. Chen",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.4.0"
+  },
+  {
+   "serial": "PM12-0008",
+   "step": "2.1",
+   "value": 47.3,
+   "units": "mV",
+   "timestamp": "2026-03-03T12:36:00",
+   "operator": "M. Chen",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.4.0"
+  },
+  {
+   "serial": "PM12-0008",
+   "step": "3.1",
+   "value": 90.43,
+   "units": "%",
+   "timestamp": "2026-03-03T12:39:00",
+   "operator": "M. Chen",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.4.0"
+  },
+  {
+   "serial": "PM12-0008",
+   "step": "4.1",
+   "value": 5.452,
+   "units": "A",
+   "timestamp": "2026-03-03T12:42:00",
+   "operator": "M. Chen",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.4.0"
+  },
+  {
+   "serial": "PM12-0008",
+   "step": "5.1",
+   "value": 447,
+   "units": "MOhm",
+   "timestamp": "2026-03-03T12:45:00",
+   "operator": "M. Chen",
+   "station": "BENCH-B",
+   "software": "atp-seq 2.4.0"
+  }
+ ]
+}

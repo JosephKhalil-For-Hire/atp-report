@@ -1,0 +1,38 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: python -m pip install -e .[test]
+      - name: Unit tests
+        run: python -m pytest -v
+      - name: Sample report (exit code 1 is expected; one sample unit fails on purpose)
+        shell: bash
+        run: |
+          set +e
+          atp-report examples/bench-log.csv --limits examples/limits.yaml --html report.html --pdf report.pdf
+          code=$?
+          test "$code" = "1"
+      - name: Upload the sample report
+        if: always() && matrix.os == 'ubuntu-latest' && matrix.python-version == '3.13'
+        uses: actions/upload-artifact@v7
+        with:
+          name: sample-report
+          path: |
+            report.html
+            report.pdf

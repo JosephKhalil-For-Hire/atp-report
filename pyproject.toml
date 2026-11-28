@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atp-report"
+version = "0.1.0"
+description = "Judge hardware bench logs against a limits file, flag drift across units, and write an HTML and PDF acceptance test report."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["pyyaml>=6", "reportlab>=4"]
+
+[project.optional-dependencies]
+ai = ["anthropic>=1"]
+test = ["pytest>=8"]
+
+[project.scripts]
+atp-report = "atpreport.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

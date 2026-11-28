@@ -1,0 +1,15 @@
+# Made-up example: a fictional 12 V power module. Not from any real product or company.
+procedure: PM-12 Power Module Acceptance Test
+revision: C
+steps:
+  - {id: "1.1", name: "Output voltage, no load",   units: V,    low: 11.88, high: 12.12, nominal: 12.0}
+  - {id: "1.2", name: "Output voltage, full load", units: V,    low: 11.76, high: 12.12, nominal: 11.95}
+  - {id: "2.1", name: "Output ripple",              units: mV,   high: 50}
+  - {id: "3.1", name: "Efficiency at full load",    units: "%",  low: 88}
+  - {id: "4.1", name: "Current limit trip point",   units: A,    low: 5.2, high: 5.8, nominal: 5.5}
+  - {id: "5.1", name: "Insulation resistance",      units: MOhm, low: 100}
+drift:
+  min_units: 5        # need at least this many units before judging a trend
+  horizon_units: 10   # warn if the trend line reaches a limit within this many more units
+  warn_margin: 0.2    # or if the last fitted value is within 20% of the band from the limit
+  min_r2: 0.6         # ignore noisy, weak trends
