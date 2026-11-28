@@ -54,13 +54,14 @@ def test_trend_away_from_one_sided_limit_ignored(procedure):
 
 def test_near_limit_margin_flag(procedure):
     # Voltage band 4.9 to 5.1 (span 0.2). Horizon 0 turns off the "reaches the limit" rule,
-    # so only the margin rule can fire: the fall ends 0.035 V (17.5% of the band) above the low limit.
+    # so only the margin rule can fire: the fall ends 0.03 V (15% of the band) above the low limit.
+    # (Kept off a .5% boundary: Python 3.12 changed sum() precision, so 17.5% rounded differently on 3.11.)
     proc = replace(procedure, drift=replace(procedure.drift, horizon_units=0))
-    rows = [r for i, v in enumerate([4.96, 4.955, 4.95, 4.945, 4.94, 4.935]) for r in full_unit(f"SN{i}", i * 10, v=v)]
+    rows = [r for i, v in enumerate([4.955, 4.95, 4.945, 4.94, 4.935, 4.93]) for r in full_unit(f"SN{i}", i * 10, v=v)]
     [flag] = [f for f in find_drift(evaluate(rows, proc), proc) if f.step.id == "1"]
     assert flag.toward == "low"
-    assert flag.margin_fraction == pytest.approx(0.175)
-    assert flag.reason == "last fitted value is 18% of the band from the low limit"
+    assert flag.margin_fraction == pytest.approx(0.15)
+    assert flag.reason == "last fitted value is 15% of the band from the low limit"
 
 
 def test_sample_data_flags_ripple(examples):
